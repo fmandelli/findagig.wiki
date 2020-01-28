@@ -2,7 +2,7 @@
 DDD approach to define packages and class names.
 
 ### Packages
-#### gigfinder.subject-name
+#### finagig.subject-name
    *the current bounded context, a domain or sub-domain of the project*
 - **api**  
    *the client interface, in this case, the Rest Controller*
