@@ -1,6 +1,6 @@
 ## Development Workflow
 Using a Trunk Based Development with short-lived feature branches merged to master via Github Pull Request (PR).  
-That approach implies that there must be some Continuous Integration running on the master branch.  
+That approach implies that there must be some [Continuous Integration](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/about-continuous-integration) running on the master branch.  
 
 ## Simple Rules
 - No commit directly to master (our trunk) is permitted
