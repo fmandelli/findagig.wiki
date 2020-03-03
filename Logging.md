@@ -33,8 +33,18 @@ To apply _**Observability**_ concepts and instrument the application in order to
 
 ## In Practice: Humio
 
-1. Log file created is `findagig-batch/logs/findagig-batch.log` (start the applicatin to see it)
-1. Create a free account at [Humio](https://www.humio.com/getting-started)
-1. Install [Filebeat](https://www.elastic.co/downloads/beats/filebeat). Pay attention to install the Free Open Source version (OSS). It won't work with the Elastic not free version.
-2. Check the file [filebeat-batch.yml](../blob/master/findagig-batch/filebeat-batch.yml)
-2.   There are two environment variable that must be provided:(FILEBEAT_TOKEN, FILEBEAT_LOGFILE)
+- Log file created is `findagig-batch/logs/findagig-batch.log` (start the applicatin to see it)
+- Sign in [Humio](https://cloud.humio.com/sandbox/settings/repo-settings) using `findagig` github account
+- Install [Filebeat](https://www.elastic.co/downloads/beats/filebeat). Pay attention to install the Free Open Source version (OSS). It won't work with the Elastic not free version.
+- Check the file [filebeat-batch.yml](../blob/master/findagig-batch/filebeat-batch.yml)
+  - There are two environment variable that must be provided:
+    - FILEBEAT_TOKEN: 
+      - Get the token at [humio api tokens](https://cloud.humio.com/sandbox/settings/ingest-tokens)
+      - Before start Filebeat, create the environment variable (`export FILEBEAT_TOKEN=[token value]`)
+    - FILEBEAT_LOGFILE
+      - It's the **complete** path of the log application file. Something like: `/Users/me/development/findagig/findagig-batch/logs/findagig-batch.log`
+      - Before start Filebeat, create the environment variable (`export FILEBEAT_LOGFILE=[file path]`)
+- Start Filebeat
+  - `filebeat  -c [your complete path]/findagig/findagig-batch/filebeat-batch.yml -e`
+- Start the app 
+
