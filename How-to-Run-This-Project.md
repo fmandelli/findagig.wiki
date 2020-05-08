@@ -2,7 +2,7 @@ You as a developer/contributor can choose between two environments to run this p
 
 **Local (a.k.a. DEV environment)**
 
-Before running the proper command, ensure that both Kafka and MySQL are locally installed and running.
+Before running the proper commands, ensure that both Kafka and MySQL are **locally** installed and running.
 After setting them up, simply run the following commands on a terminal window:
 
 `cd <path-to-project-root>/findagig/findagig-batch`
