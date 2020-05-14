@@ -50,3 +50,10 @@ To apply _**Observability**_ concepts and instrument the application in order to
 - In case you are using a **Debian distribution**, it is likely that you will have to change the owner of `filebeat-batch.yml` to **root**. However, such modification will cause the start command (see above) NOT to work, as you will need to issue `sudo filebeat`, and `sudo` clears ALL ENVIRONMENT variables for security reasons. By using `sudo -E` all environment variables will be preserverd, so that the following command should be considered to start filebeat instead:
   - `sudo -E filebeat  -c [your complete path]/findagig/findagig-batch/filebeat-batch.yml -e`
 
+## Testing Filebeat
+
+- Testing file configuration format  
+`filebeat test config -c [PATH]/filebeat-batch.yml`
+
+- Testing if output is working   
+`filebeat test output -c [PATH]/filebeat-batch.yml`
